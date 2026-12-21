@@ -1,0 +1,25 @@
+{
+  "name": "the-edit-marketplace",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "start": "next start --webpack",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.5.3",
+    "typescript": "^5",
+    "@next/swc-wasm-nodejs": "16.5.3"
+  }
+}
